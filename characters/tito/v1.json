@@ -1,0 +1,40 @@
+{
+  "id": "tito",
+  "name": "Tito",
+  "version": 1,
+  "status": "draft",
+  "approved_by": null,
+  "basis": "Short-haired look in ETON3471.JPG selected for this sample by the assistant; user likeness approval pending. Other source photos show a different hairstyle and are not mixed into this version. Fictional costume and powers, not facts about Tito.",
+  "immutable_traits": [
+    "Warm light skin and broad softly rounded face",
+    "Thick short dark-brown tousled hair swept upward, no ponytail",
+    "Substantial full dark-brown beard joined to moustache",
+    "Strong eyebrows, rounded nose, warm expressive eyes",
+    "Natural sturdy broad-shouldered build, not an exaggerated bodybuilder"
+  ],
+  "do_not_change": [
+    "Do not change hair length, hairline, beard or face between panels",
+    "Do not substitute a generic square-jawed superhero",
+    "Do not invent eye colour from these photographs",
+    "No mask, cape, lettered emblem or clean-shaven version",
+    "Silver analog watch always on LEFT wrist"
+  ],
+  "costumes": {
+    "classroom": "Slate-blue button-up shirt, sleeves rolled to elbows, dark navy undershirt, dark trousers, plain silver analog watch on LEFT wrist.",
+    "hero-reveal": "Same slate-blue rolled-sleeve shirt pulled open over fitted dark navy suit. One cyan outlined shield emblem, no letters, subtle cyan seams. Same LEFT-wrist silver analog watch. No cape or mask."
+  },
+  "references": [
+    {
+      "path": "google_drive/ETON3471.JPG",
+      "sha256": "1c517f0892bd73c126db12386a4d99b6a1460e77cae893616fc03899b518f1f0",
+      "role": "primary_photo",
+      "source_drive_id": "15_aUDCc_cXOXe0bwyZmRPAzOLrLsdWkl"
+    },
+    {
+      "path": "assets/characters/tito/v1/portrait.png",
+      "sha256": "3757a1a7f939a5b2176d21ff4b6b17dce25758c3795c917e20bfa89f4df0de07",
+      "role": "identity_anchor",
+      "source_drive_id": null
+    }
+  ]
+}

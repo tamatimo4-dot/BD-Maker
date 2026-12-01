@@ -1,0 +1,239 @@
+{
+  "story_id": "the-fine-print",
+  "number": 1,
+  "language": "en",
+  "title": "TITO",
+  "subtitle": "THE FINE PRINT",
+  "chapter": "01 / THE UNDECLARED RISK",
+  "footer": "TO BE CONTINUED",
+  "canvas": [
+    1800,
+    2546
+  ],
+  "style": "Premium contemporary European graphic novel. Precise expressive black ink, subtle painted paper texture, warm ivory/ochre daylight, deep petrol shadows, restrained luminous cyan for powers. Natural human anatomy.",
+  "cast": [
+    {
+      "id": "tito",
+      "version": 1,
+      "file": "characters/tito/v1.json",
+      "sha256": "1a48bc16e2bd7c4e4e3ae6195ce9c35010dcd2c4248acc6134a4b16bf25bea45"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "approved_by": null,
+    "checks": {
+      "likeness": false,
+      "costume": false,
+      "anatomy": false,
+      "lettering": false,
+      "reading_order": false,
+      "story_continuity": false
+    },
+    "notes": [
+      "Assistant visual pass completed; user approval of likeness and fictional costume is pending.",
+      "Photos are reference inputs, not public repository assets."
+    ]
+  },
+  "panels": [
+    {
+      "id": "panel-01",
+      "box": [
+        90,
+        270,
+        1620,
+        595
+      ],
+      "characters": [
+        "tito"
+      ],
+      "costumes": {
+        "tito": "classroom"
+      },
+      "art": {
+        "path": "assets/stories/the-fine-print/page-001/panel-01.png",
+        "sha256": "3ba483c4f342c404b2e04bade6bb0060b0b1131d27aac2a3a13f8f21b58d4787"
+      },
+      "art_direction": "Wide horizontal university insurance class in warm morning light. Older grey-haired male lecturer in ochre jacket at left, blank dark chalkboard. Tito seated center-right at desk with notebook, pencil and white takeaway cup. Clearly recognizable three-quarter face, slightly amused. Keep upper left clear for lettering.",
+      "lettering": [
+        {
+          "kind": "caption",
+          "box": [
+            24,
+            20,
+            610,
+            54
+          ],
+          "text": "09:17 / INSURANCE THEORY",
+          "font_size": 25
+        },
+        {
+          "kind": "speech",
+          "box": [
+            380,
+            112,
+            550,
+            133
+          ],
+          "text": "Insurance begins with one question:\nwhat could go wrong?",
+          "font_size": 25,
+          "tail": [
+            245,
+            220
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panel-02",
+      "box": [
+        90,
+        890,
+        795,
+        565
+      ],
+      "characters": [
+        "tito"
+      ],
+      "costumes": {
+        "tito": "classroom"
+      },
+      "art": {
+        "path": "assets/stories/the-fine-print/page-001/panel-02.png",
+        "sha256": "9174189f3888fc0e2a3ea37c7bfc345fd32859b9a64d312b846f2b1253957341"
+      },
+      "art_direction": "Tight close-up UNDER classroom desk: LEFT palm with silver analog watch and slate-blue rolled cuff secretly projects small cyan force field catching falling white takeaway coffee cup and droplets above the floor. Correct hand anatomy. No face needed. Blurred chair legs, ochre floor; dark upper fifth.",
+      "lettering": [
+        {
+          "kind": "caption",
+          "box": [
+            22,
+            22,
+            465,
+            58
+          ],
+          "text": "Small risks? Covered.",
+          "font_size": 26
+        }
+      ]
+    },
+    {
+      "id": "panel-03",
+      "box": [
+        910,
+        890,
+        800,
+        565
+      ],
+      "characters": [
+        "tito"
+      ],
+      "costumes": {
+        "tito": "classroom"
+      },
+      "art": {
+        "path": "assets/stories/the-fine-print/page-001/panel-03.png",
+        "sha256": "6482abc8ff9097a4029c4c9559f200ae3e5129535fe0bead714539df3f02f9a1"
+      },
+      "art_direction": "Close-up of Tito seated, holding smartphone in RIGHT hand low at left, screen away from viewer. Cyan phone glow on beard, eyes down at screen, quietly alert determination. Warm blurred classroom. Clear dark top fifth.",
+      "lettering": [
+        {
+          "kind": "alert",
+          "box": [
+            22,
+            20,
+            730,
+            93
+          ],
+          "text": "CITY ALERT\nTRAM 07 · BRAKE FAILURE",
+          "font_size": 24
+        }
+      ]
+    },
+    {
+      "id": "panel-04",
+      "box": [
+        90,
+        1480,
+        740,
+        920
+      ],
+      "characters": [
+        "tito"
+      ],
+      "costumes": {
+        "tito": "classroom"
+      },
+      "art": {
+        "path": "assets/stories/the-fine-print/page-001/panel-04.png",
+        "sha256": "5b1196030e53514860cb753d6218541e987ea0c1256851e410f99710d9b73461"
+      },
+      "art_direction": "Tall shot of Tito at open classroom door, hand on handle, turning back with knowing half smile. Grey-haired teacher in ochre jacket behind. Slate-blue shirt still closed. Amber corridor light, dark petrol walls, upper quarter clear.",
+      "lettering": [
+        {
+          "kind": "speech",
+          "box": [
+            24,
+            24,
+            435,
+            87
+          ],
+          "text": "Tito? Your answer?",
+          "font_size": 28,
+          "tail": [
+            100,
+            216
+          ]
+        },
+        {
+          "kind": "speech",
+          "box": [
+            230,
+            145,
+            480,
+            90
+          ],
+          "text": "Prevention, sir.",
+          "font_size": 30,
+          "tail": [
+            465,
+            295
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panel-05",
+      "box": [
+        855,
+        1480,
+        855,
+        920
+      ],
+      "characters": [
+        "tito"
+      ],
+      "costumes": {
+        "tito": "hero-reveal"
+      },
+      "art": {
+        "path": "assets/stories/the-fine-print/page-001/panel-05.png",
+        "sha256": "39c767d7534b6e2a0dff793d2a31c280002da331dbde0781be12c66baab781f2"
+      },
+      "art_direction": "Hero reveal in empty university stairwell: low-angle waist-up Tito pulls open same slate-blue rolled-sleeve shirt with both hands, revealing navy suit with ONE cyan outlined shield. No letters inside emblem. LEFT wrist silver analog watch. Kind determined face looks toward daylight upper right, natural sturdy build. Cyan protective energy arc around shoulders, stairs and European city rooftops in window. Dark simple bottom fifth.",
+      "lettering": [
+        {
+          "kind": "caption",
+          "box": [
+            24,
+            754,
+            807,
+            140
+          ],
+          "text": "Some people manage risk.\nTito stops it.",
+          "font_size": 32
+        }
+      ]
+    }
+  ]
+}

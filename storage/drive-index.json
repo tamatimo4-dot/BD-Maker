@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "updated_on": "2026-12-01",
+  "sync_mode": "Explicit connector operations; no automatic sync",
+  "folders": {
+    "root": "1dLLaAKPMmcplht_Rl5eLCLcPesop-Icg",
+    "characters": "1uxCHFPFEd9unVq8Jkc-wNa-iODrBRpKM",
+    "tito_originals": "1LXZKBvpyOnGahnRh3ZAm7LiZrCqiOM-D",
+    "tito_comic_references": "140WMP0MTiWHvOeqa3eW7cJhdDsux7MSq",
+    "stories": "1MHqaO-dqDj1nn-bKAwJ9wAduR3FAn5wh",
+    "the_fine_print": "19NbCbYqU_LeorTjjI4y2-NLKB93J-QgV"
+  },
+  "files": [
+    {
+      "key": "tito-original",
+      "path": "google_drive/ETON3471.JPG",
+      "drive_file_id": "15_aUDCc_cXOXe0bwyZmRPAzOLrLsdWkl",
+      "parent_folder_id": "1LXZKBvpyOnGahnRh3ZAm7LiZrCqiOM-D",
+      "sha256": "1c517f0892bd73c126db12386a4d99b6a1460e77cae893616fc03899b518f1f0",
+      "size_bytes": 142241
+    },
+    {
+      "key": "tito-portrait-v1",
+      "path": "assets/characters/tito/v1/portrait.png",
+      "drive_file_id": "1KjR-rccFzxfRR0gAsecNlx5A26OGyxfb",
+      "parent_folder_id": "140WMP0MTiWHvOeqa3eW7cJhdDsux7MSq",
+      "sha256": "3757a1a7f939a5b2176d21ff4b6b17dce25758c3795c917e20bfa89f4df0de07",
+      "size_bytes": 1389683
+    },
+    {
+      "key": "tito-bible-v1",
+      "path": "characters/tito/CHARACTER-BIBLE.md",
+      "drive_file_id": "1BWXpbdLnuxaXB8IHcqN8lBVLd0zYd17d",
+      "parent_folder_id": "140WMP0MTiWHvOeqa3eW7cJhdDsux7MSq",
+      "sha256": "ace19c9c5e763a0f22d35787694b3d0eb99ce9337022d7e171f143963693c96e",
+      "size_bytes": 2164
+    },
+    {
+      "key": "page-001-png",
+      "path": "exports/the-fine-print/tito-page-001.png",
+      "drive_file_id": "1h4RM7FueyEshKW6TuUJK2nTp0N-zzEkN",
+      "parent_folder_id": "19NbCbYqU_LeorTjjI4y2-NLKB93J-QgV",
+      "sha256": "6a182df70870ac4e8857836cbb8eb5171052130728f60706dab4674f845cc55b",
+      "size_bytes": 4767735
+    },
+    {
+      "key": "page-001-pdf",
+      "path": "exports/the-fine-print/tito-page-001.pdf",
+      "drive_file_id": "1pwEHeUr5yjfWghS65b10Vo75qdIJBoiV",
+      "parent_folder_id": "19NbCbYqU_LeorTjjI4y2-NLKB93J-QgV",
+      "sha256": "ef0365cb766dc90c7cbcd1d3c90c31405770bada5dd1ca62e4f5c1dce0b0c168",
+      "size_bytes": 627258
+    },
+    {
+      "key": "story-script",
+      "path": "stories/the-fine-print/script.md",
+      "drive_file_id": "1V_YUkl6UOlcOvQ_fDi9efPCm6A1wZQsq",
+      "parent_folder_id": "19NbCbYqU_LeorTjjI4y2-NLKB93J-QgV",
+      "sha256": "ec0abcac303abc7362a93b6b528d36e0250cf4c28b5183e4be03b433ea8fab4a",
+      "size_bytes": 1632
+    },
+    {
+      "key": "tito-manifest-v1",
+      "path": "characters/tito/v1.json",
+      "drive_file_id": "1w3wMAH1v2PEYI1x7HKgYkSxnNeDHUuwz",
+      "parent_folder_id": "140WMP0MTiWHvOeqa3eW7cJhdDsux7MSq",
+      "sha256": "1a48bc16e2bd7c4e4e3ae6195ce9c35010dcd2c4248acc6134a4b16bf25bea45",
+      "size_bytes": 1882
+    },
+    {
+      "key": "source-archive-v1",
+      "path": "exports/the-fine-print/source-archive-v1.zip",
+      "drive_file_id": "1cX97IpyhnwEPaEM0L3e2E3MUVk892Dvo",
+      "parent_folder_id": "19NbCbYqU_LeorTjjI4y2-NLKB93J-QgV",
+      "sha256": "11b0fccd0bf5c426fab4d99777c1dd5a343b106c123b4903662468aab84a379f",
+      "size_bytes": 13528599
+    }
+  ],
+  "archived_assets": [
+    {
+      "path": "assets/stories/the-fine-print/page-001/panel-01.png",
+      "archive_key": "source-archive-v1",
+      "archive_member": "assets/stories/the-fine-print/page-001/panel-01.png",
+      "sha256": "3ba483c4f342c404b2e04bade6bb0060b0b1131d27aac2a3a13f8f21b58d4787"
+    },
+    {
+      "path": "assets/stories/the-fine-print/page-001/panel-02.png",
+      "archive_key": "source-archive-v1",
+      "archive_member": "assets/stories/the-fine-print/page-001/panel-02.png",
+      "sha256": "9174189f3888fc0e2a3ea37c7bfc345fd32859b9a64d312b846f2b1253957341"
+    },
+    {
+      "path": "assets/stories/the-fine-print/page-001/panel-03.png",
+      "archive_key": "source-archive-v1",
+      "archive_member": "assets/stories/the-fine-print/page-001/panel-03.png",
+      "sha256": "6482abc8ff9097a4029c4c9559f200ae3e5129535fe0bead714539df3f02f9a1"
+    },
+    {
+      "path": "assets/stories/the-fine-print/page-001/panel-04.png",
+      "archive_key": "source-archive-v1",
+      "archive_member": "assets/stories/the-fine-print/page-001/panel-04.png",
+      "sha256": "5b1196030e53514860cb753d6218541e987ea0c1256851e410f99710d9b73461"
+    },
+    {
+      "path": "assets/stories/the-fine-print/page-001/panel-05.png",
+      "archive_key": "source-archive-v1",
+      "archive_member": "assets/stories/the-fine-print/page-001/panel-05.png",
+      "sha256": "39c767d7534b6e2a0dff793d2a31c280002da331dbde0781be12c66baab781f2"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.local/
+.cache/
+.env
+.env.*
+!.env.example
+# Original photographs and full-resolution art live in Drive, never in Git.
+google_drive/
+assets/
+exports/
+Unselected files/
